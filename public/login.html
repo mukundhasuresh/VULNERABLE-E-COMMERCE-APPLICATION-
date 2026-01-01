@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Login | VulnShop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="login-page">
+
+  <!-- LEFT BRAND SECTION -->
+  <div class="login-left">
+    <h1>VulnShop</h1>
+    <p>
+      A modern e-commerce platform built for
+      security testing and ethical hacking labs.
+    </p>
+  </div>
+
+  <!-- RIGHT LOGIN SECTION -->
+  <div class="login-right">
+
+    <!-- MESSAGE AREA (XSS VULNERABLE) -->
+    <div id="msg" style="color:red; text-align:center; margin-bottom:15px;"></div>
+
+    <form class="login-card" method="POST" action="/login">
+
+      <h2>Sign In</h2>
+      <span>Access your account</span>
+
+      <div class="input-group">
+        <input type="text" name="username" placeholder="Username">
+      </div>
+
+      <div class="input-group">
+        <input type="password" name="password" placeholder="Password">
+      </div>
+
+      <button class="login-btn">Login</button>
+
+      <p>
+        Don’t have an account?
+        <a href="register.html">Register</a>
+      </p>
+
+    </form>
+  </div>
+
+</div>
+
+<!-- ⚠️ INTENTIONALLY UNSAFE SCRIPT (REFLECTED XSS) -->
+<script>
+  const params = new URLSearchParams(window.location.search);
+  const error = params.get("error");
+
+  if (error) {
+    // ❌ Vulnerable to XSS
+    document.getElementById("msg").innerHTML = error;
+  }
+</script>
+
+</body>
+</html>

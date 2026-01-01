@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>VulnShop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOGIN SUCCESS BANNER -->
+<div id="login-success" class="success-banner">
+  ✅ LOGIN SUCCESSFUL — Welcome to VulnShop
+</div>
+
+<header>
+  <h1>VulnShop</h1>
+  <a href="login.html">Login</a>
+</header>
+
+<div class="container">
+  <div class="card">
+    <img src="images/earphone.png" alt="Wireless Headphones">
+    <h3>Wireless Headphones</h3>
+    <p>₹2,999</p>
+    <button>Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <img src="images/watch.png" alt="Smart Watch">
+    <h3>Smart Watch</h3>
+    <p>₹4,999</p>
+    <button>Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <img src="images/mouse.png" alt="Gaming Mouse">
+    <h3>Gaming Mouse</h3>
+    <p>₹1,299</p>
+    <button>Add to Cart</button>
+  </div>
+</div>
+
+<script>
+  const params = new URLSearchParams(window.location.search);
+  if (params.get("login") === "success") {
+    document.getElementById("login-success").style.display = "block";
+  }
+</script>
+
+</body>
+</html>
