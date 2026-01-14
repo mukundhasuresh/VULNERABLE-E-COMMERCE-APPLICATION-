@@ -1,4 +1,4 @@
-# 🛒 Vulnerable E-Commerce Web Application  
+# Vulnerable E-Commerce Web Application  
 **(Intentionally Insecure – For Educational & Ethical Hacking Purposes Only)**
 
 <p align="center">
@@ -7,12 +7,12 @@
   <img src="https://img.shields.io/badge/OWASP-Top%2010%20Coverage-important?style=for-the-badge" alt="OWASP">
 </p>
 
-**⚠️ IMPORTANT DISCLAIMER**  
+**IMPORTANT DISCLAIMER**  
 This application is **deliberately insecure** and contains **multiple critical vulnerabilities**.  
 **DO NOT** deploy it on any public server or expose it to the internet under any circumstances.  
 It is strictly intended for **local academic use**, security training, and ethical hacking practice only.
 
-## 🎯 Project Goal
+## Project Goal
 
 To create a simple but **realistically vulnerable** full-stack e-commerce application that demonstrates how common insecure coding practices lead to serious security issues, allowing students/security enthusiasts to:
 
@@ -20,7 +20,7 @@ To create a simple but **realistically vulnerable** full-stack e-commerce applic
 - Practice identification & exploitation techniques
 - Learn importance of secure development practices
 
-## 🛠️ Technology Stack
+## Technology Stack
 
 | Layer         | Technology              | Reason / Note                                 |
 |---------------|-------------------------|-----------------------------------------------|
@@ -29,7 +29,7 @@ To create a simple but **realistically vulnerable** full-stack e-commerce applic
 | Database      | SQLite                  | File-based, easy inspection, no setup needed  |
 | Environment   | Localhost only          | 3000 port (default)                           |
 
-## 📂 Project Structure
+## Project Structure
 vulnerable-ecommerce/
 ├── server.js               # Main Express application
 ├── package.json
@@ -43,7 +43,7 @@ vulnerable-ecommerce/
 └── images/             # Product images
 
 
-## 🚀 Quick Start (Local Setup)
+## Quick Start (Local Setup)
 
 ```bash
 # 1. Clone or download the project
@@ -60,7 +60,7 @@ node server.js
 http://localhost:3000
 
 ```
-## 🧪 Intentionally Implemented Vulnerabilities (OWASP Top 10 Coverage)
+## Intentionally Implemented Vulnerabilities (OWASP Top 10 Coverage)
 
 ## Common Web Vulnerabilities Demo
 
@@ -97,9 +97,9 @@ sqlite3 database.db "SELECT username, password FROM users;"
 - **Nmap** (Port & service discovery)
 - **SQLite CLI** / **DB Browser for SQLite**
 
-## ⚖️ Ethical & Legal Notice
+## Ethical & Legal Notice
 
-**⚠️ VERY IMPORTANT – PLEASE READ CAREFULLY**
+**VERY IMPORTANT – PLEASE READ CAREFULLY**
 
 - This project was created **exclusively for educational and academic purposes**
 - It is **intentionally vulnerable** and contains **serious security flaws** by design
@@ -115,7 +115,7 @@ sqlite3 database.db "SELECT username, password FROM users;"
 
 ---
 
-## 🎓 Learning Recommendations  
+## Learning Recommendations  
 (How to Turn This Vulnerable App into a Secure One)
 
 After successfully exploiting and understanding each vulnerability, challenge yourself with these practical security improvements:
